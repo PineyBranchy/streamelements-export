@@ -1,0 +1,30 @@
+{
+  "name": "se-export",
+  "version": "0.1.0",
+  "description": "Lossless backup exporter for StreamElements account state.",
+  "type": "module",
+  "bin": {
+    "se-export": "src/cli.js"
+  },
+  "scripts": {
+    "start": "node src/cli.js"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "author": "PineyBranchy",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/PineyBranchy/streamelements-export.git"
+  },
+  "homepage": "https://github.com/PineyBranchy/streamelements-export#readme",
+  "bugs": {
+    "url": "https://github.com/PineyBranchy/streamelements-export/issues"
+  },
+  "dependencies": {
+    "archiver": "^7.0.1",
+    "commander": "^12.1.0",
+    "undici": "^6.21.0"
+  }
+}
